@@ -1,0 +1,92 @@
+{
+ "name": "my-character",
+ "height_m": 1.5,
+ "model": "parts",
+ "parts": [
+  "base",
+  "hair_back",
+  "hair_front",
+  "top",
+  "skirt",
+  "shoes"
+ ],
+ "hide_under_clothes": [],
+ "background": [
+  218,
+  218,
+  217
+ ],
+ "drawing_light": {
+  "pitch": 45,
+  "table": [
+   [
+    0,
+    0
+   ],
+   [
+    30,
+    10
+   ],
+   [
+    90,
+    45
+   ],
+   [
+    150,
+    150
+   ],
+   [
+    180,
+    180
+   ]
+  ],
+  "offset": 0
+ },
+ "skin": "^body_",
+ "skin_ignore": "shadow|hair_.*_(skin|neck)",
+ "sheets": {
+  "cloth": {
+   "file": "drawings/01.jpg",
+   "m_per_px": 0.0012
+  }
+ },
+ "views": {
+  "full_f": {
+   "sheet": "cloth",
+   "yaw": 0,
+   "axis": [
+    500,
+    1400
+   ],
+   "frame": [
+    0,
+    0.78,
+    0.62,
+    1.6
+   ],
+   "pose": "T",
+   "boxes": {
+    "上着": [
+     -25,
+     25,
+     88,
+     119
+    ],
+    "スカート": [
+     -20,
+     20,
+     55,
+     89
+    ]
+   }
+  }
+ },
+ "vrm": {
+  "meta": {
+   "name": "キャラの名前",
+   "authors": [
+    "作者の名前"
+   ]
+  }
+ }
+}

@@ -1,0 +1,3 @@
+// glTF として正しいかを、公式の検査道具 gltf-validator で見る:  node validate.cjs モデル.vrm [...]
+const fs = require('fs'), v = require('gltf-validator');
+(async () => { let e = 0; for (const f of process.argv.slice(2)) { const r = await v.validateBytes(new Uint8Array(fs.readFileSync(f)), { maxIssues: 0 }); const m = {}; for (const x of r.issues.messages) (m[x.severity + ' ' + x.code] ??= []).push(x.pointer + ' ' + x.message.slice(0, 110)); console.log(f, `エラー ${r.issues.numErrors} / 注意 ${r.issues.numWarnings} / 情報 ${r.issues.numInfos}`); for (const k in m) console.log('  ', ['エラー', '注意', '情報', 'ヒント'][k[0]] + k.slice(1), m[k].length + '件', '例:', m[k][0]); e += r.issues.numErrors; } process.exit(e ? 1 : 0); })();

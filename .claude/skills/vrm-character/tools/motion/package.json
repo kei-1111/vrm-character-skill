@@ -1,0 +1,11 @@
+{
+  "name": "character-vrm-motion",
+  "private": true,
+  "type": "module",
+  "description": "VRM を three-vrm で実際に動かして確かめる道具",
+  "dependencies": {
+    "three": "0.188.0",
+    "@pixiv/three-vrm": "3.7.0",
+    "gltf-validator": "2.0.0-dev.3.10"
+  }
+}
